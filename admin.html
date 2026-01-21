@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>لوحة الأدمن</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <h2>Smart Appointment</h2>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="booking.html">booking</a>
+      <a href="dashboard.html">dashboard</a>
+      <a href="admin.html">admin</a>
+      <a href="login.html">login</a>
+      <a href="register.html">register</a>
+    </div>
+  </nav>
+
+  <main class="dashboard-main">
+    <h1>كل المواعيد</h1>
+
+    <div class="filters">
+      <input type="text" id="filterUser" placeholder="فلترة حسب البريد الإلكتروني">
+      <select id="filterStatus">
+        <option value="">فلترة حسب الحالة</option>
+        <option value="Pending">Pending</option>
+        <option value="Accepted">Accepted</option>
+        <option value="Rejected">Rejected</option>
+      </select>
+      <input type="date" id="filterDate" placeholder="فلترة حسب التاريخ">
+      <button id="applyFilters" class="btn">تطبيق الفلترة</button>
+    </div>
+
+    <table id="adminAppointmentsTable" class="dashboard-table">
+      <thead>
+        <tr>
+          <th>الاسم</th>
+          <th>البريد الإلكتروني</th>
+          <th>التاريخ</th>
+          <th>الوقت</th>
+          <th>الحالة</th>
+          <th>الإجراءات</th>
+        </tr>
+      </thead>
+      <tbody>
+
+      </tbody>
+    </table>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
+

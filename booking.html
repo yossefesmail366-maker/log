@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>حجز موعد</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <h2>Smart Appointment</h2>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="booking.html">booking</a>
+      <a href="dashboard.html">dashboard</a>
+      <a href="admin.html">admin</a>
+      <a href="login.html">login</a>
+      <a href="register.html">register</a>
+    </div>
+  </nav>
+  <div class="booking-container">
+    <h2>booking</h2>
+    <form id="appointmentForm">
+      <label>Nama</label>
+      <input type="text" id="name" required>
+
+      <label>Email</label>
+      <input type="email" id="email" required>
+
+      <label>Date</label>
+      <input type="date" id="date" required>
+
+      <label>TIme</label>
+      <select id="time" required>
+        <option value="">اختر الوقت</option>
+        <option value="09:00">09:00</option>
+        <option value="10:00">10:00</option>
+        <option value="10:30">10:30</option>
+        <option value="12:00">12:00</option>
+        <option value="13:00">13:00</option>
+        <option value="13:30">13:30</option>
+        <option value="14:00">14:00</option>
+        <option value="16:00">16:00</option>
+      </select>
+
+      <button type="submit" class="btn">تأكيد الحجز</button>
+    </form>
+  </div>
+
+  <script src="booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2>Smart Appointment</h2>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="booking.html">booking</a>
+      <a href="dashboard.html">dashboard</a>
+      <a href="admin.html">admin</a>
+      <a href="login.html">login</a>
+      <a href="register.html">register</a>
+    </div>
+  </nav>
+
+  <div class="booking-container">
+    <h2>Login</h2>
+
+    <input type="email" id="loginEmail" placeholder="Email">
+    
+    <div class="password-box">
+      <input type="password" id="loginPassword" placeholder="Password">
+      <span class="toggle" onclick="togglePassword('loginPassword')">👁️</span>
+    </div>
+
+    <button onclick="login()">Login</button>
+    <p style="margin-top:10px; text-align:center;">
+     
+    </p>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
